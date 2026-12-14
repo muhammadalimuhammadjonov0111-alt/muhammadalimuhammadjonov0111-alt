@@ -1,16 +1,25 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:38BDF8,100:818CF8&height=240&section=header&text=Muhammadali%20Muhammadjonov&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20%2F%20Frontend%20Developer&descAlignY=58&descSize=18" alt="header" />
+<!-- Header Banner -->
+<img src="https://vercel.app" alt="Header" width="100%" />
 
+<!-- Typing Animation -->
 <a href="https://github.com/muhammadalimuhammadjonov0111-alt">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Salom!+Men+Muhammadali+%F0%9F%91%8B;Veb-saytlar+yarataman+%F0%9F%92%BB;React+%26+TypeScript+ishqibozi+%E2%9A%9B%EF%B8%8F;Har+kuni+yangi+narsa+o%27rganaman+%F0%9F%9A%80;Yangi+loyihalarga+ochiqman+%F0%9F%A4%9D" alt="Typing SVG" />
+  <img src="https://demolab.com" alt="Typing SVG" />
 </a>
 
-<br/><br/>
+<br/>
 
-![Profil ko'rishlar](https://komarev.com/ghpvc/?username=muhammadalimuhammadjonov0111-alt&label=Profil+ko%27rishlar&color=38BDF8&style=for-the-badge)
-[![Telegram](https://img.shields.io/badge/Telegram-@muhammadalitel-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/muhammadalitel)
-[![Gmail](https://img.shields.io/badge/Gmail-Yozing-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhammadalimuhammadjonov0111@gmail.com)
+<!-- Social & Profile Badges -->
+<p>
+  <img src="https://komarev.com" alt="Profil ko'rishlar" />
+  <a href="https://t.me/muhammadalitel">
+    <img src="https://img.shields.io/badge/Telegram-@muhammadalitel-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+  </a>
+  <a href="mailto:muhammadalimuhammadjonov0111@gmail.com">
+    <img src="https://shields.io" alt="Gmail" />
+  </a>
+</p>
 
 </div>
 
@@ -18,59 +27,82 @@
 
 ## 👨‍💻 Men haqimda
 
-```js
-const muhammadali = {
+```ts
+interface Developer {
+  ism: string;
+  mutaxassislik: string;
+  asosiyStek: string[];
+  organilmoqda: string[];
+  maqsad: string;
+  hamkorlikkaOchiq: boolean;
+}
+
+const muhammadali: Developer = {
   ism: "Muhammadali Muhammadjonov",
-  kasb: "Full-Stack / Frontend dasturchi",
-  asosiyTexnologiyalar: ["React", "TypeScript", "Node.js"],
-  hozirO‘rganyapman: ["Backend arxitektura", "Testlash", "UI animatsiyalar"],
-  maqsad: "Real muammolarni hal qiladigan mahsulotlar yaratish",
-  hamkorlikkaOchiqmi: true,
+  mutaxassislik: "Full-Stack / Frontend Developer",
+  asosiyStek: ["React", "TypeScript", "JavaScript", "Node.js", "HTML/CSS"],
+  organilmoqda: ["Backend arxitektura", "Testing", "UI/UX animatsiyalar"],
+  maqsad: "Foydalanuvchilar uchun qulay va tezkor veb-ilovalar yaratish",
+  hamkorlikkaOchiq: true,
 };
 ```
 
-- 🎯 Tez, qulay va chiroyli veb-saytlar yaratishga intilaman
-- 🏫 Maktab uchun **Sportf-41** tizimini yaratdim
-- 🌱 Har kuni yangi narsa o‘rganaman va kodimni yaxshilayman
-- 📫 Yozing: [Telegram](https://t.me/muhammadalitel) · [Email](mailto:muhammadalimuhammadjonov0111@gmail.com)
+* 🎯 **Asosiy yo'nalish:** Tezkor, moslashuvchan (responsive) va zamonaviy veb-interfeyslar qurish.
+* 🏫 **Amaliy tajriba:** Maktab sport tizimini avtomatlashtiruvchi **Sportf-41** CRM loyihasi muallifi.
+* 🌱 **Doimiy rivojlanish:** Har kuni yangi kutubxonalar va dasturlash yondashuvlarini amaliyotda sinab ko'raman.
 
 ---
 
-## 🛠 Texnologiyalar
+## 🛠 Texnologiyalar va vositalar
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,vite,git,github,vscode,vercel&theme=dark&perline=11" alt="Texnologiyalar" />
+| Frontend | Backend & Asboblar |
+| :---: | :---: |
+| <img src="https://skillicons.dev" alt="Frontend" /> | <img src="https://skillicons.dev" alt="Backend va vositalar" /> |
 
 </div>
 
 ---
 
-## 🚀 Tanlangan loyiha
+## 🚀 Asosiy loyiha
 
 <div align="center">
 
-<a href="https://github.com/muhammadalimuhammadjonov0111-alt/maktab-41">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=muhammadalimuhammadjonov0111-alt&repo=maktab-41&theme=tokyonight&hide_border=true&bg_color=090D16" alt="Sportf-41" />
-</a>
-
-**Sportf-41** — maktab sport to‘garaklari, o‘quvchilar, dars jadvali, murabbiylar, sport zallari, davomat va sinflararo o‘yinlarni boshqarish tizimi.
-
-[![Saytni ko'rish](https://img.shields.io/badge/Saytni_ko'rish-38BDF8?style=for-the-badge&logo=vercel&logoColor=white)](https://maktab-41.vercel.app)
-[![Kod](https://img.shields.io/badge/Kod-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/muhammadalimuhammadjonov0111-alt/maktab-41)
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/muhammadalimuhammadjonov0111-alt/maktab-41">
+        <img src="https://vercel.app" alt="Sportf-41" />
+      </a>
+    </td>
+    <td width="50%">
+      <h3>🏆 Sportf-41 — Maktab Sport CRM</h3>
+      <p>Maktab sport to'garaklari, o'quvchilar davomati, dars jadvali, murabbiylar va sinflararo musobaqalarni boshqarish uchun yaratilgan to'liq veb-tizim.</p>
+      <p>
+        <a href="https://maktab-41.vercel.app">
+          <img src="https://shields.io" alt="Demo" />
+        </a>
+        <a href="https://github.com/muhammadalimuhammadjonov0111-alt/maktab-41">
+          <img src="https://shields.io" alt="Code" />
+        </a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 </div>
 
 ---
 
-## 🎯 Maqsadlarim
+## 🎯 Rivojlanish rejasi (Roadmap)
 
-- [x] HTML, CSS va JavaScript asoslarini o‘rganish
-- [x] Birinchi to‘liq loyihani internetga chiqarish
-- [x] Shaxsiy portfolio sayti yaratish
-- [ ] React va TypeScript’da kuchli loyihalar yaratish
-- [ ] Node.js bilan o‘z backend xizmatlarimni yozish
-- [ ] Ochiq kodli loyihalarga hissa qo‘shish
+- [x] HTML5, CSS3 va zamonaviy JavaScript (ES6+) asoslarini mukammal o'zlashtirish
+- [x] Ilk to'liq veb-loyihani ishlab chiqish va internetga joylash (Deploy)
+- [x] Shaxsiy portfolio va GitHub profilini professional shakllantirish
+- [ ] **React** va **TypeScript** yordamida murakkab SPA ilovalar yaratish
+- [ ] **Node.js** va ma'lumotlar bazalari bilan to'liq REST API yozish
+- [ ] Open-source (ochiq kodli) loyihalarda faol ishtirok etish
 
 ---
 
@@ -78,36 +110,28 @@ const muhammadali = {
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=muhammadalimuhammadjonov0111-alt&show_icons=true&theme=tokyonight&hide_border=true&bg_color=090D16" alt="Statistika" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadalimuhammadjonov0111-alt&layout=compact&theme=tokyonight&hide_border=true&bg_color=090D16" alt="Tillar" />
+<img height="165" src="https://vercel.app" alt="Statistika" />
+<img height="165" src="https://vercel.app" alt="Tillar" />
 
-<img src="https://streak-stats.demolab.com?user=muhammadalimuhammadjonov0111-alt&theme=tokyonight&hide_border=true&background=090D16" alt="Streak" />
+<br/>
+
+<img src="https://demolab.com" alt="Streak" />
 
 </div>
 
 <details>
-<summary><b>📈 Faoliyat grafigi</b></summary>
+<summary><b>📈 Batafsil faoliyat grafigi va yutuqlarni ko'rish</b></summary>
 <br/>
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=muhammadalimuhammadjonov0111-alt&theme=tokyo-night&hide_border=true&bg_color=090D16&color=38BDF8&line=818CF8&point=F8FAFC&area=true" alt="Faoliyat grafigi" />
-
-</div>
-</details>
-
-<details>
-<summary><b>🏆 Yutuqlar (kupelar)</b></summary>
-<br/>
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=muhammadalimuhammadjonov0111-alt&theme=tokyonight&no-frame=true&no-bg=true&column=7" alt="Kupelar" />
-
+  <img src="https://vercel.app" alt="Faoliyat grafigi" />
+  <br/><br/>
+  <img src="https://github-profile-trophy.vercel.app/?username=muhammadalimuhammadjonov0111-alt&theme=tokyonight&no-frame=true&no-bg=true&column=7" alt="Kupelar" />
 </div>
 </details>
 
 ---
 
-## 🐍 Hissalar ilonchasi
+## 🐍 Hissalar (Contribution) animatsiyasi
 
 <div align="center">
 
@@ -123,14 +147,15 @@ const muhammadali = {
 
 <div align="center">
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Iqtibos" />
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dasturchi iqtibosi" />
 
-### 📫 Aloqa
+### 📫 Bog'lanish uchun
 
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/muhammadalitel)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhammadalimuhammadjonov0111@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/muhammadalimuhammadjonov0111-alt)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,100:818CF8&height=120&section=footer" alt="footer" />
+<!-- Footer Banner -->
+<img src="https://vercel.app" alt="Footer" width="100%" />
 
 </div>
